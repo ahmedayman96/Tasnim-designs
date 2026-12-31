@@ -618,6 +618,122 @@
     ]
   },
   {
+    "slug": "madinaty-apartment-living",
+    "title": "The Entrance and Living Room",
+    "titleAr": "المدخل والمعيشة",
+    "service": "3d",
+    "project": "Madinaty Apartment",
+    "location": "Madinaty",
+    "description": "A long living room in cream and walnut, entered past a lit glass display cabinet and an oak column. A deep cream sectional with rust cushions sits on a soft rug around marble coffee tables, under a wall of lit floating shelves, with dark green bouclé armchairs, a reeded smoked-glass partition, and the television on a fluted oak wall above a low floating unit. Linear track lights run the ceiling.",
+    "images": [
+      "/architecture/madinaty-apartment/living_01.webp",
+      "/architecture/madinaty-apartment/living_02.webp",
+      "/architecture/madinaty-apartment/living_03.webp",
+      "/architecture/madinaty-apartment/living_04.webp",
+      "/architecture/madinaty-apartment/living_05.webp",
+      "/architecture/madinaty-apartment/living_06.webp",
+      "/architecture/madinaty-apartment/living_07.webp",
+      "/architecture/madinaty-apartment/living_08.webp",
+      "/architecture/madinaty-apartment/living_09.webp"
+    ]
+  },
+  {
+    "slug": "madinaty-apartment-office",
+    "title": "The Office",
+    "titleAr": "المكتب",
+    "service": "3d",
+    "project": "Madinaty Apartment",
+    "location": "Madinaty",
+    "description": "A study corner opening off the living room behind a black-framed glass screen: a built-in window seat under Roman blinds, a long white desk with two task chairs, and an arched oak niche of lit shelving for a coffee station.",
+    "images": [
+      "/architecture/madinaty-apartment/office_01.webp",
+      "/architecture/madinaty-apartment/office_02.webp",
+      "/architecture/madinaty-apartment/office_03.webp",
+      "/architecture/madinaty-apartment/office_04.webp"
+    ]
+  },
+  {
+    "slug": "madinaty-apartment-dining",
+    "title": "The Dining Room",
+    "titleAr": "السفرة",
+    "service": "3d",
+    "project": "Madinaty Apartment",
+    "location": "Madinaty",
+    "description": "The dining room framed by a rounded oak arch with lit glass display cabinets either side: an oval marble table with rust velvet and cream bouclé chairs under a crystal chandelier, and a wall of pebble-shaped mirrors and slim wall lights over a curved walnut sideboard.",
+    "images": [
+      "/architecture/madinaty-apartment/dining_01.webp",
+      "/architecture/madinaty-apartment/dining_02.webp"
+    ]
+  },
+  {
+    "slug": "madinaty-apartment-kitchen",
+    "title": "The Kitchen",
+    "titleAr": "المطبخ",
+    "service": "3d",
+    "project": "Madinaty Apartment",
+    "location": "Madinaty",
+    "description": "A closed kitchen behind reeded smoked-glass sliding doors: gloss white upper cabinets and charcoal base units around a U-shaped black granite worktop and splashback, a built-in oven and microwave in a walnut tall unit, and lit open shelving at the end of the run.",
+    "images": [
+      "/architecture/madinaty-apartment/kitchen_01.webp",
+      "/architecture/madinaty-apartment/kitchen_02.webp",
+      "/architecture/madinaty-apartment/kitchen_03.webp",
+      "/architecture/madinaty-apartment/kitchen_04.webp"
+    ]
+  },
+  {
+    "slug": "madinaty-apartment-master-suite",
+    "title": "The Master Bedroom and Bathroom",
+    "titleAr": "غرفة النوم الرئيسية وحمامها",
+    "service": "3d",
+    "project": "Madinaty Apartment",
+    "location": "Madinaty",
+    "description": "A master suite in walnut and cream on a herringbone floor: a low upholstered bed facing a bathroom enclosed in black-framed glass, a lounge sofa, and a wall of walnut wardrobes with lit glass doors around a dressing table. The bathroom pairs a freestanding stone bath with a walk-in shower, a wall-hung WC, a floating vanity and lit stone niches.",
+    "images": [
+      "/architecture/madinaty-apartment/master_01.webp",
+      "/architecture/madinaty-apartment/master_02.webp",
+      "/architecture/madinaty-apartment/master_03.webp",
+      "/architecture/madinaty-apartment/master_04.webp",
+      "/architecture/madinaty-apartment/master_05.webp",
+      "/architecture/madinaty-apartment/master_06.webp",
+      "/architecture/madinaty-apartment/master_07.webp",
+      "/architecture/madinaty-apartment/master_08.webp",
+      "/architecture/madinaty-apartment/master_09.webp"
+    ]
+  },
+  {
+    "slug": "madinaty-apartment-kids-room-one",
+    "title": "Kids' Room: Proposal One",
+    "titleAr": "غرفة الأطفال: الاقتراح الأول",
+    "service": "3d",
+    "project": "Madinaty Apartment",
+    "location": "Madinaty",
+    "description": "The first of two schemes for the children's room: twin beds against a climbing wall of oak panel and holds, a padded ball pit, a small table and chairs, a lit shelving wall for toys and books, and white wardrobes, with an orange rug and an oval mirror on a beaded oak frame.",
+    "images": [
+      "/architecture/madinaty-apartment/kids_a_01.webp",
+      "/architecture/madinaty-apartment/kids_a_02.webp",
+      "/architecture/madinaty-apartment/kids_a_03.webp",
+      "/architecture/madinaty-apartment/kids_a_04.webp",
+      "/architecture/madinaty-apartment/kids_a_05.webp",
+      "/architecture/madinaty-apartment/kids_a_06.webp"
+    ]
+  },
+  {
+    "slug": "madinaty-apartment-kids-room-two",
+    "title": "Kids' Room: Proposal Two",
+    "titleAr": "غرفة الأطفال: الاقتراح الثاني",
+    "service": "3d",
+    "project": "Madinaty Apartment",
+    "location": "Madinaty",
+    "description": "The second scheme for the children's room: a raised oak sleeping loft over a reading nook, reached by a stair and climbing wall, with overhead monkey bars, a ladder, a ball pit and a play table beneath the window, and the same lit shelving and white wardrobes.",
+    "images": [
+      "/architecture/madinaty-apartment/kids_b_01.webp",
+      "/architecture/madinaty-apartment/kids_b_02.webp",
+      "/architecture/madinaty-apartment/kids_b_03.webp",
+      "/architecture/madinaty-apartment/kids_b_04.webp",
+      "/architecture/madinaty-apartment/kids_b_05.webp"
+    ]
+  },
+  {
     "slug": "66-motors-showroom",
     "title": "The Showroom",
     "titleAr": "صالة العرض",
